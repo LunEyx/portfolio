@@ -1,7 +1,7 @@
 import { styled } from 'styled-system/jsx'
-import Badge from './ui/badge/Badge'
+import Badge from '@/components/ui/badge/Badge'
 
-const About = () => {
+const Hero = () => {
   return (
     <styled.div
       width="100vw"
@@ -34,4 +34,4 @@ const About = () => {
   )
 }
 
-export default About
+export default Hero

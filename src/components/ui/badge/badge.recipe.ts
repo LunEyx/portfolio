@@ -8,6 +8,7 @@ export const badgeRecipe = defineRecipe({
     alignItems: 'center',
     borderRadius: 'full',
     color: 'colorPalette.400',
+    fontWeight: 'bold',
   },
   variants: {
     variant: {

@@ -1,10 +1,22 @@
 import { styled } from 'styled-system/jsx'
-import Hero from './components/Hero'
+import Hero from '@/components/sections/Hero'
+import About from '@/components/sections/About'
+import Skill from '@/components/sections/Skill'
+import WorkExperience from './components/sections/WorkExperience'
+import Project from './components/sections/Project'
+import Education from './components/sections/Education'
 
 const App = () => {
   return (
     <styled.div display="flex" flexDirection="column" alignItems="center">
       <Hero />
+      <styled.div width="full" maxWidth="breakpoint-lg">
+        <About />
+        <Skill />
+        <WorkExperience />
+        <Project />
+        <Education />
+      </styled.div>
     </styled.div>
   )
 }

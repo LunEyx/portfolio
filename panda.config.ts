@@ -28,6 +28,8 @@ export default defineConfig({
             DEFAULT: { value: '{colors.stone.100}' },
             subtle: { value: '{colors.stone.400}' },
             primary: { value: '{colors.blue.400}' },
+            secondary: { value: '{colors.blue.600}' },
+            emphasized: { value: 'linear-gradient(45deg, {colors.white} 0%, {colors.blue.400} 100%)' },
           },
         },
       },
@@ -41,6 +43,21 @@ export default defineConfig({
     'html, body': {
       backgroundColor: 'bg',
       color: 'fg',
+    },
+    'h2, h3': {
+      textTransform: 'uppercase',
+      fontWeight: 'bold',
+    },
+    h2: {
+      background: 'fg.emphasized',
+      backgroundClip: 'text',
+      WebkitTextFillColor: 'transparent',
+      display: 'inline-block',
+      fontSize: { base: '2xl', md: '5xl' },
+    },
+    h3: {
+      color: 'fg.secondary',
+      fontSize: { base: 'xl', md: '3xl' },
     },
   },
 
