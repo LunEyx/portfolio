@@ -12,7 +12,8 @@ const Card = (props: CardProps) => {
   return (
     <styled.div
       width="full"
-      border="4px solid {colors.blue.400}"
+      bg="rgb(17, 15, 20)"
+      border="1px solid rgb(33, 32, 35)"
       borderRadius="xl"
       display="flex"
       flexDir="column"

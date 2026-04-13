@@ -1,5 +1,7 @@
+import { motion } from 'motion/react'
 import { styled } from 'styled-system/jsx'
 import Badge from '@/components/ui/badge/Badge'
+import TypeWriter from '../ui/TypeWriter'
 
 const Hero = () => {
   return (
@@ -17,9 +19,21 @@ const Hero = () => {
       <styled.h1 fontSize="clamp(3rem, 10vw, 9rem)" textAlign="center">
         Hello World! I'm Jerry
       </styled.h1>
-      <styled.h1 color="fg.subtle">
-        {'<'}Full-Stack Developer{' />'}
-      </styled.h1>
+      <styled.div display="flex" alignItems="end">
+        <styled.h3 color="fg.primary">
+          <TypeWriter texts={['Frontend', 'Full-Stack', 'DevOps', 'Blockchain']} />
+        </styled.h3>
+
+        <styled.h3 color="fg.primary">
+          <motion.span
+            style={{ fontSize: '1.2em' }}
+            animate={{ opacity: [1, 0, 1], transition: { duration: 0.5, repeat: Infinity, ease: 'linear' } }}
+          >
+            |
+          </motion.span>
+        </styled.h3>
+        <styled.h3 color="fg">&nbsp;Developer</styled.h3>
+      </styled.div>
       <styled.div display="flex" gap={2} pt="4" flexWrap="wrap" justifyContent="center">
         <Badge colorPalette="fuchsia">UI / UX</Badge>
         <Badge colorPalette="violet">Frontend</Badge>

@@ -16,7 +16,7 @@ export default defineConfig({
     extend: {
       tokens: {
         colors: {
-          blackDenim: { value: '#1d1f27' },
+          blackDenim: { value: 'rgb(11,11,14)' },
         },
       },
       semanticTokens: {
@@ -27,7 +27,7 @@ export default defineConfig({
           fg: {
             DEFAULT: { value: '{colors.stone.100}' },
             subtle: { value: '{colors.stone.400}' },
-            primary: { value: '{colors.blue.400}' },
+            primary: { value: '{colors.blue.500}' },
             secondary: { value: '{colors.blue.600}' },
             emphasized: { value: 'linear-gradient(45deg, {colors.white} 0%, {colors.blue.400} 100%)' },
           },
@@ -40,7 +40,7 @@ export default defineConfig({
   },
 
   globalCss: {
-    'html, body': {
+    'html body': {
       backgroundColor: 'bg',
       color: 'fg',
     },

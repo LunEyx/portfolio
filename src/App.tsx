@@ -10,7 +10,7 @@ const App = () => {
   return (
     <styled.div display="flex" flexDirection="column" alignItems="center">
       <Hero />
-      <styled.div width="full" maxWidth="breakpoint-lg">
+      <styled.div width="full" maxWidth="breakpoint-lg" display="flex" flexDir="column" gap={64}>
         <About />
         <Skill />
         <WorkExperience />
