@@ -3,6 +3,7 @@ import { motion } from 'motion/react'
 import { styled } from 'styled-system/jsx'
 import Heading from '@/components/ui/Heading'
 import { cva } from 'styled-system/css'
+import TerminalCard from '../ui/TerminalCard'
 
 const spanStyle = cva({
   variants: {
@@ -23,25 +24,7 @@ const About = () => {
       <span>
         <Heading>About Me</Heading>
       </span>
-      <styled.div
-        display="flex"
-        justifyContent="center"
-        alignItems="center"
-        position="relative"
-        bgColor="#212121"
-        border="1px solid #454545"
-        boxShadow="0px 0px rgba(0, 0, 0, 0.7), 0 0 1px rgba(255, 255, 255, 0.1)"
-        borderRadius="18px 18px 0 0"
-        p={2}
-      >
-        <styled.div display="flex" gap={2} position="absolute" left={3}>
-          <styled.div w="1rem" h="1rem" bgColor="#FF5F56" borderRadius="full" />
-          <styled.div w="1rem" h="1rem" bgColor="#FFBD1E" borderRadius="full" />
-          <styled.div w="1rem" h="1rem" bgColor="#27C93F" borderRadius="full" />
-        </styled.div>
-        <styled.div fontSize={{ base: 'sm', md: 'md' }}>Jerry@Sydney:~/portfolio</styled.div>
-      </styled.div>
-      <styled.div border="1px solid #454545" borderRadius="0 0 18px 18px" p={8}>
+      <TerminalCard title="Jerry@Sydney:~/portfolio">
         <div className="terminal-prompt">
           <styled.span color="#7aa2f7">&nbsp; Jerry ░▒▓ …/portfolio $</styled.span>
           <styled.span color="fg.subtle" marginLeft="8px">
@@ -61,8 +44,9 @@ const About = () => {
         <div>
           Outside of work, that same curiosity follows me home. I spend a lot of my time{' '}
           <ColorSpan variant="hobby">gaming</ColorSpan>, <ColorSpan variant="hobby">crafting</ColorSpan>, and{' '}
-          <ColorSpan variant="hobby">puzzling</ColorSpan>—basically anything that involves a bit of strategy or hands-on
-          creativity. For me, software development is just another way to channel that drive to build and solve things.
+          <ColorSpan variant="hobby">puzzling</ColorSpan> -— basically anything that involves a bit of strategy or
+          hands-on creativity. For me, software development is just another way to channel that drive to build and solve
+          things.
           <motion.span
             animate={{
               opacity: [0, 0, 1, 1],
@@ -72,7 +56,7 @@ const About = () => {
             _
           </motion.span>
         </div>
-      </styled.div>
+      </TerminalCard>
     </styled.div>
   )
 }

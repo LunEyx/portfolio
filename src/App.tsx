@@ -5,6 +5,7 @@ import Skill from '@/components/sections/Skill'
 import WorkExperience from './components/sections/WorkExperience'
 import Project from './components/sections/Project'
 import Education from './components/sections/Education'
+import Footer from './components/sections/Footer'
 
 const App = () => {
   return (
@@ -16,6 +17,7 @@ const App = () => {
         <WorkExperience />
         <Project />
         <Education />
+        <Footer />
       </styled.div>
     </styled.div>
   )

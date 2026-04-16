@@ -2,8 +2,17 @@ import { motion } from 'motion/react'
 import { styled } from 'styled-system/jsx'
 import Badge from '@/components/ui/badge/Badge'
 import TypeWriter from '../ui/TypeWriter'
+import { FaLinkedin, FaGithub } from 'react-icons/fa'
 
 const Hero = () => {
+  const onLinkedInClick = () => {
+    window.open('http://linkedin.com/in/jerry-lam-luneyxlab', '_blank')
+  }
+
+  const onGithubClick = () => {
+    window.open('https://github.com/LunEyx', '_blank')
+  }
+
   return (
     <styled.div
       id="hero"
@@ -13,12 +22,12 @@ const Hero = () => {
       flexDirection="column"
       justifyContent="center"
       alignItems="center"
+      gap={4}
     >
       <Badge colorPalette="blue" variant="outline">
         AVAILABLE FOR NEW OPPORTUNITIES
       </Badge>
-      <h2>Hello World!</h2>
-      <h1>I'm Jerry</h1>
+      <h1>Jerry Lam</h1>
       <styled.div display="flex" alignItems="end">
         <styled.h2 color="fg.primary">
           <TypeWriter texts={['Frontend', 'Full-Stack', 'DevOps', 'Blockchain']} />
@@ -46,6 +55,14 @@ const Hero = () => {
         <Badge colorPalette="sky">Software Architecture</Badge>
         <Badge colorPalette="cyan">Blockchain</Badge>
         <Badge colorPalette="teal">AI / Machine Learning</Badge>
+      </styled.div>
+      <styled.div mt={4} display="flex" justifyContent="center" alignItems="center" gap={4}>
+        <styled.button colorPalette="blue" onClick={onLinkedInClick}>
+          <FaLinkedin size={24} />
+        </styled.button>
+        <styled.button colorPalette="blue" onClick={onGithubClick}>
+          <FaGithub size={24} />
+        </styled.button>
       </styled.div>
     </styled.div>
   )

@@ -55,6 +55,7 @@ export default defineConfig({
       color: 'fg',
       fontSize: { base: 'lg', md: 'xl', lg: '2xl' },
       fontFamily: '{fonts.mono}',
+      overflowX: 'hidden',
     },
     'h1, h2': {
       textTransform: 'uppercase',
@@ -86,6 +87,19 @@ export default defineConfig({
       color: 'fg.primary',
       fontWeight: 'bold',
       fontSize: { base: 'xl', md: '2xl', lg: '3xl' },
+    },
+    button: {
+      display: 'inline-flex',
+      alignItems: 'center',
+      padding: '10px 20px',
+      borderRadius: '8px',
+      fontSize: '14px',
+      fontWeight: 'bold',
+      textDecoration: 'none',
+      transition: 'all 0.2s ease-in-out',
+      cursor: 'pointer',
+      backgroundColor: 'colorPalette.500/15',
+      color: 'colorPalette.400',
     },
   },
 
