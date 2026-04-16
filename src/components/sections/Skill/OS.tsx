@@ -1,35 +1,30 @@
 import { styled } from 'styled-system/jsx'
-import Badge from '@/components/ui/badge/Badge'
+import LogoBadge from '@/components/ui/badge/LogoBadge'
 import Card from '@/components/ui/Card'
+import { FaWindows, FaApple, FaLinux } from 'react-icons/fa'
 
 const OS = () => {
   return (
-    <Card title="OS">
+    <Card id="skill-os" title="OS">
       <styled.div display="flex" gap={2} flexWrap="wrap">
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
+        <LogoBadge>
           <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-windows8-original colored" />
+            <FaWindows size="3rem" color="#0078D6" />
             Windows
           </styled.div>
-        </Badge>
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
+        </LogoBadge>
+        <LogoBadge>
           <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-apple-original colored" />
+            <FaApple size="3rem" />
             Mac
           </styled.div>
-        </Badge>
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
+        </LogoBadge>
+        <LogoBadge>
           <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-linux-plain colored" />
+            <FaLinux size="3rem" />
             Linux
           </styled.div>
-        </Badge>
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
-          <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-ubuntu-plain colored" />
-            WSL2
-          </styled.div>
-        </Badge>
+        </LogoBadge>
       </styled.div>
     </Card>
   )

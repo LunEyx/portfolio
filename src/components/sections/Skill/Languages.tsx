@@ -1,35 +1,36 @@
 import { styled } from 'styled-system/jsx'
-import Badge from '@/components/ui/badge/Badge'
+import LogoBadge from '@/components/ui/badge/LogoBadge'
 import Card from '@/components/ui/Card'
+import { SiJavascript, SiTypescript, SiPython, SiGnubash } from 'react-icons/si'
 
 const Languages = () => {
   return (
-    <Card title="Languages">
+    <Card id="skill-languages" title="Languages">
       <styled.div display="flex" gap={2} flexWrap="wrap">
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
-          <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-javascript-plain colored" />
+        <LogoBadge>
+          <styled.div display="flex" flexDir="column" alignItems="center" justifyContent="center" gap={2}>
+            <SiJavascript size="3rem" color="#F7DF1E" />
             JavaScript
           </styled.div>
-        </Badge>
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
+        </LogoBadge>
+        <LogoBadge>
           <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-typescript-plain colored" />
+            <SiTypescript size="3rem" color="#3178C6" />
             TypeScript
           </styled.div>
-        </Badge>
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
+        </LogoBadge>
+        <LogoBadge>
           <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-python-plain colored" />
+            <SiPython size="3rem" color="#3776AB" />
             Python
           </styled.div>
-        </Badge>
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
+        </LogoBadge>
+        <LogoBadge>
           <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-bash-plain colored" color="white !important" />
+            <SiGnubash size="3rem" color="#4EAA25" />
             Bash
           </styled.div>
-        </Badge>
+        </LogoBadge>
       </styled.div>
     </Card>
   )

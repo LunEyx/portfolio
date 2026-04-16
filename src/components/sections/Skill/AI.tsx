@@ -1,23 +1,24 @@
 import { styled } from 'styled-system/jsx'
-import Badge from '@/components/ui/badge/Badge'
+import LogoBadge from '@/components/ui/badge/LogoBadge'
 import Card from '@/components/ui/Card'
+import { SiGithubcopilot, SiGooglegemini } from 'react-icons/si'
 
 const AI = () => {
   return (
-    <Card title="AI">
+    <Card id="skill-ai" title="AI">
       <styled.div display="flex" gap={2} flexWrap="wrap">
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
+        <LogoBadge>
           <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-github-original colored" />
+            <SiGithubcopilot size="3rem" color="#6E40C9" />
             GitHub Copilot
           </styled.div>
-        </Badge>
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
+        </LogoBadge>
+        <LogoBadge>
           <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-google-plain colored" />
+            <SiGooglegemini size="3rem" color="#8E75C2" />
             Gemini CLI
           </styled.div>
-        </Badge>
+        </LogoBadge>
       </styled.div>
     </Card>
   )

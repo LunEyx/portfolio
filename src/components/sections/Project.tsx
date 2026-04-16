@@ -4,7 +4,9 @@ import Heading from '@/components/ui/Heading'
 const Project = () => {
   return (
     <styled.div display="flex">
-      <Heading>Project</Heading>
+      <span>
+        <Heading>Project</Heading>
+      </span>
     </styled.div>
   )
 }

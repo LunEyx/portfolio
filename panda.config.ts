@@ -1,5 +1,7 @@
 import { defineConfig } from '@pandacss/dev'
 import { badgeRecipe } from './src/components/ui/badge/badge.recipe'
+import { sideNavigatorRecipe } from './src/components/ui/sideNavigator/sideNavigator.recipe'
+import { timelineRecipe } from './src/components/ui/timeline/timeline.recipe'
 
 export default defineConfig({
   // Whether to use css reset
@@ -18,6 +20,12 @@ export default defineConfig({
         colors: {
           blackDenim: { value: 'rgb(11,11,14)' },
         },
+        fonts: {
+          mono: {
+            value:
+              "'ProggyClean', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
+          },
+        },
       },
       semanticTokens: {
         colors: {
@@ -35,6 +43,8 @@ export default defineConfig({
       },
       recipes: {
         badge: badgeRecipe,
+        sideNavigator: sideNavigatorRecipe,
+        timeline: timelineRecipe,
       },
     },
   },
@@ -43,21 +53,39 @@ export default defineConfig({
     'html body': {
       backgroundColor: 'bg',
       color: 'fg',
+      fontSize: { base: 'lg', md: 'xl', lg: '2xl' },
+      fontFamily: '{fonts.mono}',
     },
-    'h2, h3': {
+    'h1, h2': {
       textTransform: 'uppercase',
       fontWeight: 'bold',
+      letterSpacing: '0.05em',
+    },
+    h1: {
+      background: 'fg.emphasized',
+      WebkitTextFillColor: 'transparent',
+      backgroundClip: 'text',
+      display: 'inline-block',
+      fontSize: { base: '2xl', sm: '3xl', md: '4xl', lg: '5xl' },
+    },
+    '#hero h1': {
+      fontSize: 'clamp(3rem, 10vw, 9rem)',
+      letterSpacing: '0.05em',
     },
     h2: {
-      background: 'fg.emphasized',
-      backgroundClip: 'text',
-      WebkitTextFillColor: 'transparent',
-      display: 'inline-block',
-      fontSize: { base: '2xl', md: '5xl' },
+      fontSize: { base: '2xl', md: '3xl', lg: '4xl' },
+    },
+    '#hero h2': {
+      fontSize: 'clamp(1.5rem, 5vw, 4.5rem)',
+    },
+    '#skill h2': {
+      fontSize: { base: 'md', md: 'lg', lg: 'xl' },
+      color: 'fg.primary',
     },
     h3: {
-      color: 'fg.secondary',
-      fontSize: { base: 'xl', md: '3xl' },
+      color: 'fg.primary',
+      fontWeight: 'bold',
+      fontSize: { base: 'xl', md: '2xl', lg: '3xl' },
     },
   },
 

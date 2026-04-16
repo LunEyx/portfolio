@@ -1,35 +1,36 @@
 import { styled } from 'styled-system/jsx'
-import Badge from '@/components/ui/badge/Badge'
+import LogoBadge from '@/components/ui/badge/LogoBadge'
 import Card from '@/components/ui/Card'
+import { SiReact, SiNextdotjs, SiRedux, SiTailwindcss } from 'react-icons/si'
 
 const Frontend = () => {
   return (
-    <Card title="Frontend">
+    <Card id="skill-frontend" title="Frontend">
       <styled.div display="flex" gap={2} flexWrap="wrap">
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
+        <LogoBadge>
           <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-react-original colored" />
+            <SiReact size="3rem" color="#61DAFB" />
             React
           </styled.div>
-        </Badge>
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
+        </LogoBadge>
+        <LogoBadge>
           <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-nextjs-plain" />
+            <SiNextdotjs size="3rem" />
             Next.js
           </styled.div>
-        </Badge>
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
+        </LogoBadge>
+        <LogoBadge>
           <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-redux-original colored" />
+            <SiRedux size="3rem" color="#764ABC" />
             Redux
           </styled.div>
-        </Badge>
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
+        </LogoBadge>
+        <LogoBadge>
           <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-tailwindcss-original colored" />
+            <SiTailwindcss size="3rem" color="#06B6D4" />
             Tailwind
           </styled.div>
-        </Badge>
+        </LogoBadge>
       </styled.div>
     </Card>
   )

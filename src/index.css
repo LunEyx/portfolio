@@ -1,1 +1,10 @@
 @layer reset, base, tokens, recipes, utilities;
+
+@font-face {
+  font-family: 'ProggyClean';
+  src: url('./assets/ProggyCleanCENerdFontMono-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 150%;
+}

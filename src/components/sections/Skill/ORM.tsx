@@ -1,23 +1,24 @@
 import { styled } from 'styled-system/jsx'
-import Badge from '@/components/ui/badge/Badge'
+import LogoBadge from '@/components/ui/badge/LogoBadge'
 import Card from '@/components/ui/Card'
+import { SiPrisma, SiGraphql } from 'react-icons/si'
 
 const ORM = () => {
   return (
-    <Card title="ORM">
+    <Card id="skill-orm" title="ORM">
       <styled.div display="flex" gap={2} flexWrap="wrap">
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
+        <LogoBadge>
           <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-prisma-original colored" />
+            <SiPrisma size="3rem" />
             Prisma
           </styled.div>
-        </Badge>
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
+        </LogoBadge>
+        <LogoBadge>
           <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-graphql-plain colored" />
+            <SiGraphql size="3rem" color="#E10098" />
             GraphQL
           </styled.div>
-        </Badge>
+        </LogoBadge>
       </styled.div>
     </Card>
   )

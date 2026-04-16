@@ -1,29 +1,32 @@
 import { styled } from 'styled-system/jsx'
-import Badge from '@/components/ui/badge/Badge'
+import LogoBadge from '@/components/ui/badge/LogoBadge'
 import Card from '@/components/ui/Card'
+import { FaAws } from 'react-icons/fa'
+import { SiDocker } from 'react-icons/si'
+import { VscAzure } from 'react-icons/vsc'
 
 const DevOps = () => {
   return (
-    <Card title="DevOps & Cloud">
+    <Card id="skill-devops" title="DevOps & Cloud">
       <styled.div display="flex" gap={2} flexWrap="wrap">
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
+        <LogoBadge>
           <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-docker-plain colored" />
+            <SiDocker size="3rem" color="#2496ED" />
             Docker
           </styled.div>
-        </Badge>
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
+        </LogoBadge>
+        <LogoBadge>
           <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-amazonwebservices-plain-wordmark colored" />
+            <FaAws size="3rem" color="#FF9900" />
             AWS
           </styled.div>
-        </Badge>
-        <Badge colorPalette="slate" borderRadius="md" p={4} aspectRatio="1/1">
+        </LogoBadge>
+        <LogoBadge>
           <styled.div display="flex" flexDir="column" alignItems="center" gap={2}>
-            <styled.i fontSize="5xl" className="devicon-azure-plain colored" />
+            <VscAzure size="3rem" color="#0078D4" />
             Azure
           </styled.div>
-        </Badge>
+        </LogoBadge>
       </styled.div>
     </Card>
   )

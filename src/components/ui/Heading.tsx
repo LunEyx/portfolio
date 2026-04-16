@@ -5,7 +5,11 @@ interface HeadingProps {
 }
 
 const Heading = (props: HeadingProps) => {
-  return <styled.h2>{props.children}</styled.h2>
+  return (
+    <styled.h1 mt={24} mb={8}>
+      {props.children}
+    </styled.h1>
+  )
 }
 
 export default Heading
